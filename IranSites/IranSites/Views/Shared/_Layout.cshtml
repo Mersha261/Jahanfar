@@ -1,0 +1,228 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - IranSites</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/IranSites.styles.css" asp-append-version="true" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+   <body id="body">
+    <!-- Header -->
+    <header class="container py-3">
+        <div class="row align-items-center justify-content-between">
+            <div class="col-4 col-md-2 logo">
+                <img src="/photo/download.png" alt="لوگو" class="img-fluid">
+            </div>
+
+            <div class="col-8 col-md-6">
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="جستجو" aria-label="search">
+                    <button class="btn btn-outline-secondary" type="submit">
+                        <i class="fa-solid fa-search"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div class="col-12 col-md-2 text-md-end mt-3 mt-md-0">
+                <div class="cart-icon position-relative">
+                    <a href="#" class="text-dark">
+                        <i class="fa-solid fa-cart-shopping fa-2x"></i>
+                    </a>
+                    <div class="cart-preview shadow rounded p-2 bg-white">
+                        <div class="d-flex mb-2">
+                            <img src="photo/memary.jpg" alt="محصول" style="width:50px;height:50px;object-fit:cover;">
+                            <div class="ms-2">
+                                <p class="m-0">معماری</p>
+                                <small>قیمت: 150,000 تومان</small>
+                            </div>
+                        </div>
+                        <hr class="my-1">
+                        <div class="d-flex mb-2">
+                            <img src="/photo/milad.jpg" alt="محصول" style="width:50px;height:50px;object-fit:cover;">
+                            <div class="ms-2">
+                                <p class="m-0">برج میلاد</p>
+                                <small>قیمت: 230,000 تومان</small>
+                            </div>
+                        </div>
+                        <hr class="my-1">
+                        <strong>مجموع قیمت: 380,000 تومان</strong>
+                        <div class="text-end mt-2">
+                            <a href="shopping.html" class="btn btn-sm btn-primary">مشاهده سبد خرید</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-sm bg-light navbar-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">ایران سایت</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="/Home/index">صفحه اصلی</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">محصولات</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Home/AboutUs">درباره ما</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Home/ContactUs">تماس با ما</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    
+    
+
+    <div class="row align-items-center justify-content-between">
+
+      
+
+
+        <div class="container">
+            <main role="main" class="pb-3">
+                @RenderBody()
+            </main>
+        </div>
+        <div class="container-fluid ">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="text-center mt-3"></div>
+                    <div class="section-title">
+                        <h3>پیوندهای سایت</h3>
+                    </div>
+                    <ul class="navbar-nav">
+
+                        <a class="d-block mt-2" href="#"><i class="fa fa-home"></i>خانه</a>
+
+                        <a class="d-block mt-2" href="#"><i class="fa fa-list"></i>محصولات</a>
+
+                        <a class="d-block mt-2" href="/Home/AboutUs"><i class="fa fa-info"></i>درباره ما</a>
+
+                        <a class="d-block mt-2" href="#"><i class="fa fa-phone"></i>تماس با ما</a>
+
+                        <a class="d-block mt-2" href="#"><i class="fa fa-sign-in"></i>ورود</a>
+
+                        <a class="d-block mt-2" href="#"><i class="fa fa-user"></i>ثبت نام</a>
+
+                        <a class="d-block mt-2" href="#"><i class="fa fa-shopping-cart"></i>سبد خرید</a>
+
+                    </ul>
+                    <div class="text-center mt-2"></div>
+                    <div class="section-title">
+                        <strong>شبکه های اجتماعی ما را حمایت کنید</strong>
+                    </div>
+                    <a class="text-danger mt-2 m-3 fontsize-30" target="_blank" href="https://instagram.com/progspert"><i class="fab fa-instagram fontsize30"></i></a>
+                    <a class="text-primary mt-2 m-3 fontsize-30" href="https://telegram.com/"><i class="fab fa-telegram fontsize30"></i></a>
+                    <a class="text-danger mt-2 m-3 fontsize-30" href="https://youtube.com/"><i class="fab fa-youtube fontsize30"></i></a>
+                    <a class="text-primary mt-2 m-3 fontsize-30" href="https://twitter.com/"><i class="fab fa-twitter fontsize30"></i></a>
+                    <a class="text-primary mt-2 m-3 fontsize-30" href="https://linkdin.com/"><i class="fab fa-linkdin fontsize30"></i></a>
+
+                    <div class="bg-white mt-2 p-2 border-1 roumnded"></div>
+                    <form>
+                        <input tyoe="text" placeholder="نام و نام خانوادگی" class="form-control mt-2" required />
+                        <textarea class="form-control mt-2" placeholder="متن پیغام شما" required></textarea>
+                        <input type="submit" class="btn btn-block btn-sm bg-black text-white form-control mt-2" value="ارسال نظر" />
+                    </form>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="text-center mt-3"></div>
+                    <div class="section-title">
+                        <h3>مختصری درباره ما</h3>
+                    </div>
+                    <div class="text-align-justify">
+                        لورم ایپسوم متن ساختگی با
+                        تولید سادگی نامفهوم از صنعت چاپ، و با استفاده
+                        از طراحان گرافیک است، چاپگرها و متون بلکه
+                        روزنامه و مجله در ستون و سطرآنچنان که
+                        لازم است، و برای شرایط فعلی تکنولوژی
+                        مورد نیاز، و کاربردهای متنوع با هدف بهبود
+                        ابزارهای کاربردی می باشد، کتابهای
+                        زیادی در شصت و سه درصد گذشته حال و آینده،
+                        شناخت فراوان جامعه و متخصصان را می طلبد،
+                        تا با نرم افزارها شناخت بیشتری را برای
+                        طراحان رایانه ای علی الخصوص طراحان خلاقی،
+                        و فرهنگ پیشرو در زبان فارسی ایجاد کرد،
+                        در این صورت می توان امید داشت که تمام
+                        و دشواری موجود در ارائه راهکارها، و
+                        شرایط سخت تایپ به پایان رسد و زمان مورد
+                        د طراحی اساسا مورد استفاده قرار گیرد.
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center mt-3"></div>
+                    <div class="section-title">
+                        <h3>پل های ارتباطی</h3>
+                    </div>
+                    <div>
+                        <span>شماره تماس:</span>
+                        <span> <a href="tel:09933554096"> 09933554096</a></span>
+                    </div>
+                    <div class="mt-2">
+                        <span> ایمیل: </span>
+
+                        <span><a href="mailto:fateme.jahanfar951@gmail.com"> fateme.jahanfar951@gmail.com</a></span>
+                    </div>
+                    <div class="mt-2">
+                        <span> آدرس:</span>
+
+                        <span> استان فارس ، شهرستان آباده</span>
+                    </div>
+
+                </div>
+
+            </div>
+            <footer class="border-top footer text-white">
+
+                &copy; 1404 - تمامی حقوق مادی و معنوی این وبسایت محفوظ و متعلق به فاطمه جهانفر میباشد - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+
+            </footer>
+        </div>
+
+        <div class="bg-black text-white go-to-top">
+            <a href="#body"><i class="fas fa-arrow-up text-white fontsize-30"></i></a>
+        </div>
+
+        <!-- Scripts -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+        <script>
+            const swiper = new Swiper('.swiper', {
+                loop: true,
+                autoplay: {
+                    delay: 3000,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+            });
+
+
+        </script>
+        <script src="~/lib/jquery/dist/jquery.min.js"></script>
+        <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="~/js/site.js" asp-append-version="true"></script>
+        @await RenderSectionAsync("Scripts", required: false)
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script type="module">
+            import Swiper from 'https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.mjs'
+
+            const swiper = new Swiper(...)
+        </script>
+</body>
+</html>

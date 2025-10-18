@@ -1,0 +1,136 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<!-- Swiper Slider -->
+<div class="swiper">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="/photo/milad.jpg" alt="عکس اول"></div>
+        <div class="swiper-slide"><img src="/photo/tabiat.jpg" alt="عکس دوم"></div>
+        <div class="swiper-slide"><img src="/photo/alpine.jpg" alt="عکس سوم"></div>
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+</div>
+
+<!-- Main Content -->
+
+<main class="container my-4">
+
+    <div class="bg-light p-3 rounded mt-2 text-muted">
+        ایران سرزمینی است که زیبایی‌های طبیعتش با شکوه تمدن کهنش درهم آمیخته و هر گوشه‌اش روایتگر تاریخ، فرهنگ و عشق به زندگی است.
+    </div>
+    <div class="section-title">
+        <h2>محصولات جدید</h2>
+       <h2 class="bg-danger">
+      
+           <br />
+            @ViewBag.message
+       </h2> 
+    </div>
+
+    <div class="direction-ltr"></div>
+    <!-- کارت‌های محصول -->
+    <section id="productGrid" class="container my-4">
+        <div class="row g-3">
+
+            <!-- محصول ۱ -->
+            <div class="col-6 col-md-3">
+                <div class="product-card bg-light p-2 rounded shadow text-center">
+                    <img src="/photo/farsh irani.jpg" class="img-fluid mb-2" alt="محصول">
+                    <h6 class="fw-bold">عنوان محصول</h6>
+                    <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                    <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                </div>
+            </div>
+
+            <!-- محصول‌2 -->
+            <div class="col-6 col-md-3">
+                <div class="product-card bg-light p-2 rounded shadow text-center">
+                    <img src="/photo/monabat.jpg" class="img-fluid mb-2" alt="محصول">
+                    <h6 class="fw-bold">عنوان محصول</h6>
+                    <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                    <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                </div>
+            </div>
+
+
+            <!-- محصول‌3 -->
+            <div class="col-6 col-md-3">
+                <div class="product-card bg-light p-2 rounded shadow text-center">
+                    <img src="/photo/memary.jpg" class="img-fluid mb-2" alt="محصول">
+                    <h6 class="fw-bold">عنوان محصول</h6>
+                    <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                    <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                </div>
+            </div>
+
+
+            <!-- محصول‌4 -->
+            <div class="col-6 col-md-3">
+                <div class="product-card bg-light p-2 rounded shadow text-center">
+                    <img src="/photo/maqbare-korosh.jpg" class="img-fluid mb-2" alt="محصول">
+                    <h6 class="fw-bold">عنوان محصول</h6>
+                    <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                    <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                </div>
+            </div>
+
+
+        </div>
+        <div class="section-title">
+            <h3>محصولات پرفروش</h3>
+        </div>
+        <div class="direction-ltr"></div>
+        <!-- کارت‌های محصول -->
+        <section id="productGrid" class="container my-4">
+            <div class="row g-3">
+                <!-- محصول ۱ -->
+                <div class="col-6 col-md-3">
+                    <div class="product-card bg-light p-2 rounded shadow text-center">
+                        <img src="/photo/farsh irani.jpg" class="img-fluid mb-2" alt="محصول">
+                        <h6 class="fw-bold">عنوان محصول</h6>
+                        <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                        <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                    </div>
+                </div>
+
+                <!-- محصول‌2 -->
+                <div class="col-6 col-md-3">
+                    <div class="product-card bg-light p-2 rounded shadow text-center">
+                        <img src="/photo/monabat.jpg" class="img-fluid mb-2" alt="محصول">
+                        <h6 class="fw-bold">عنوان محصول</h6>
+                        <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                        <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                    </div>
+                </div>
+
+
+                <!-- محصول‌3 -->
+                <div class="col-6 col-md-3">
+                    <div class="product-card bg-light p-2 rounded shadow text-center">
+                        <img src="/photo/memary.jpg" class="img-fluid mb-2" alt="محصول">
+                        <h6 class="fw-bold">عنوان محصول</h6>
+                        <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                        <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                    </div>
+                </div>
+
+
+                <!-- محصول‌4 -->
+                <div class="col-6 col-md-3">
+                    <div class="product-card bg-light p-2 rounded shadow text-center">
+                        <img src="/photo/maqbare-korosh.jpg" class="img-fluid mb-2" alt="محصول">
+                        <h6 class="fw-bold">عنوان محصول</h6>
+                        <p class="text-muted small">توضیح کوتاه درباره محصول</p>
+                        <button class="btn btn-sm btn-primary bg-black">افزودن به سبد خرید</button>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+</main>

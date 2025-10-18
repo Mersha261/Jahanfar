@@ -1,0 +1,328 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+a:link{
+    text-decoration: none !important
+}
+a:visited {
+    text-decoration: none !important
+}
+a:hover {
+    text-decoration: none !important
+}
+a:active {
+    text-decoration: none !important
+}
+body {
+  margin-bottom: 60px;
+}
+
+/* جهت نوشتار فارسی */
+body {
+    direction: rtl;
+}
+
+/* هدر سایت */
+.header {
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+}
+
+/* لوگو */
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+/* پیش‌نمایش سبد خرید */
+.cart-preview {
+    display: none;
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 250px;
+    z-index: 1000;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* نمایش پیش‌نمایش هنگام هاور روی آیکون */
+.cart-icon:hover .cart-preview {
+    display: block;
+}
+
+/* تصویر محصول داخل سبد خرید */
+.cart-preview img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* متن محصول */
+.cart-preview p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* قیمت محصول */
+.cart-preview small {
+    color: #666;
+}
+
+/* دکمه داخل سبد خرید */
+.cart-preview button {
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+/* اطلاعات محصول */
+.cart-preview .product-info {
+    margin-right: 10px;
+}
+
+/* اسلایدر Swiper */
+.swiper {
+    width: 100%;
+    max-width: 1200px;
+    height: 350px;
+    margin: 30px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* اسلایدها */
+.swiper-slide {
+    background: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    /* تصاویر داخل اسلاید */
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+/* واکنش‌گرایی برای موبایل */
+@media (max-width: 992px) {
+    .swiper {
+        height: 250px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .cart-preview {
+        width: 200px;
+    }
+}
+
+.product-card {
+    height: 100%;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+    .product-card img {
+        max-height: 120px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .product-card h6 {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+
+    .product-card p {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .product-card button {
+        font-size: 12px;
+        padding: 4px 10px;
+    }
+
+.product-card {
+    height: 100%;
+    min-height: 300px; /* ارتفاع ثابت برای همه کارت‌ها */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+    .product-card img {
+        height: 120px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cart-preview {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 10;
+    display: none;
+}
+
+.cart-icon:hover .cart-preview {
+    display: block;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+}
+
+theme-line {
+    width: 100%;
+    height: 1px;
+    border: 1px solid 1a92bc;
+    margin:15px 0px;
+}
+theme{ 
+    color:1a92bc !important;
+}
+.swiper {
+    width: 1100px;
+    height: 300px;
+}
+.direction-ltr{
+    direction:ltr !impotant
+}
+.direction-ltr{
+    direction: ltr !important
+}
+.theme-ltr{
+    width: 100%;
+    height: 1px;
+    border: 1p solid #1a92bc;
+    margin: 15px 0px;
+}
+.theme{
+    background-color: #4CAF50;
+    color:paleturquoise;
+    border-radius: 12px;
+    padding:10px 20px;
+    box-shadow: 0 4px 8px (0,0,0.2);
+}
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+
+}
+
+.section-title h2 {
+    font-size: 22px;
+    color: #333;
+    display: inline-block;
+    position: relative;
+    padding-botton: 10px;
+}
+.section-title h2 {
+    content: "";
+    position: absolite;
+    botton: 0;
+    transform:translateX(-10%);
+   
+}
+.section-title {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+    .section-title:{
+        content: "";
+        display: block;
+        width: 100%;
+        height: 2px;
+        background: #000000;
+        margin-top: 8px;
+    }
+
+
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+    .section-title h3 {
+        font-size: 22px;
+        color: #333;
+        display: inline-block;
+        position: relative;
+        padding-botton: 10px;
+    }
+
+    .section-title h3 {
+        content: "";
+        position: absolite;
+        botton: 0;
+        transform: translateX(-10%);
+    }
+.footer {
+    background:#1153ea
+}
+.section-title {
+   text-align : center;
+   margin: 20px 0;
+   position: relative;
+}
+.section-title::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #000000;
+    margin-top: 8px;
+}
+.text-align-justify{
+    text-align:justify
+}
+.fontsize30{
+    font-size: 30px !important
+}
+.fa-arrow-up{
+    margin: 13px;
+}
+.go-to-top{
+    position:fixed;
+    bottom: 30px;
+    right: 10px;
+    width: 60px;
+    height:40px;
+    z-index: 1100;
+    opacity:.7;
+}
